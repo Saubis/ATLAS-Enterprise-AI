@@ -159,6 +159,12 @@ ENV/
 env.bak/
 venv.bak/
 
+<<<<<<< HEAD
+=======
+# Conda environments
+conda-meta/
+
+>>>>>>> 162d2481399448367004bef3b4aa61824536572b
 # Spyder project settings
 .spyderproject
 .spyproject
